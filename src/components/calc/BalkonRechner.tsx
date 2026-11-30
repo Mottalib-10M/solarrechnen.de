@@ -83,7 +83,7 @@ export default function BalkonRechner({ lang = 'de', methodHref, preset = {}, id
             </p>
           )}
         </form>
-        <div aria-live="polite" data-resultat className={kasten}>
+        <div aria-live="polite" data-resultat className={`${kasten} lg:row-span-2`}>
           <Kopf label={tx(lang, 'Ersparnis pro Jahr', 'Saving per year')} wert={f.eur(r.ersparnisJahr)} unter={tx(lang, `${kwh(lang, r.ertrag)} Solarstrom, ${f.pct(r.eigenAnteil, 0)} davon selbst genutzt`, `${kwh(lang, r.ertrag)} of solar power, ${f.pct(r.eigenAnteil, 0)} of it used at home`)} />
           <div className="mt-3"><StackedBar ariaPrefix={tx(lang, 'Verwendung des Solarstroms', 'Where the solar power goes')} total={r.ertragBrutto} segments={[
             { label: tx(lang, 'selbst genutzt', 'used at home'), value: r.selbst, color: '#703400' },
@@ -91,11 +91,12 @@ export default function BalkonRechner({ lang = 'de', methodHref, preset = {}, id
             { label: tx(lang, 'abgeregelt', 'clipped'), value: r.abgeregelt, color: '#cbd5e1' },
           ]} /></div>
           <Zeilen rows={rows} />
-          <Monate lang={lang} werte={monate} />
           <Rechenweg lang={lang} steps={steps} />
           <Aktionen lang={lang} text={() => tx(lang, `Balkonkraftwerk ${f.num(wp)} Wp, PLZ ${plz}: ${kwh(lang, r.ertrag)} im Jahr, ${f.eur(r.ersparnisJahr)} Ersparnis`, `Plug-in solar ${f.num(wp)} Wp, postcode ${plz}: ${kwh(lang, r.ertrag)} a year, ${f.eur(r.ersparnisJahr)} saving`)} />
           <Hinweis lang={lang} methodHref={methodHref} />
         </div>
+        {/* Monatsbalken unter den Feldern (2026-11-30) : im Ergebnis standen 330 px unter dem Formular leer. */}
+        <div className="mt-4 lg:col-start-1 lg:mt-0"><Monate lang={lang} werte={monate} /></div>
       </div>
     </div>
   );

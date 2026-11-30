@@ -238,8 +238,8 @@
     "eurostat_strom": {
       "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
       "label": {
-        "de": "Eurostat nrg_pc_204: Strompreise für Haushalte",
-        "en": "Eurostat nrg_pc_204: electricity prices for households"
+        "de": "Eurostat: Strompreise für Haushalte",
+        "en": "Eurostat: electricity prices for households"
       }
     },
     "destatis_gv": {

@@ -5,8 +5,8 @@ import { route } from '../../i18n/routes';
 const lang = 'de';
 ---
 <PageLayout title={`Redaktionsgrundsätze von ${SITE_NAMES[lang]}: Quellen und Prüfung`} description="Woher Strahlung, Fördersätze, Strompreise und Registerzahlen kommen, wie oft sie geprüft werden, wer verantwortlich ist und was bei einem Fehler auf der Seite geschieht." lang={lang} noindex={true} breadcrumbs={[{ label: 'Redaktionsgrundsätze' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Redaktionsgrundsätze und Korrekturen</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Redaktionsgrundsätze und Korrekturen</h1>
     <p>Wer nach dieser Seite 500 Euro für ein Balkonkraftwerk oder 15 000 Euro für eine Dachanlage ausgibt, verlässt sich auf unsere Zahlen. Deshalb steht hier, woher jede kommt und was passiert, wenn eine nicht stimmt.</p>
     <h2>Verantwortung</h2><p>Inhalte und Rechner verantwortet {AUTHOR_NAME}. Kontakt: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Nur Primärquellen</h2>

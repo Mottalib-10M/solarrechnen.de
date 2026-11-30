@@ -29,7 +29,7 @@ const sources = Object.values(P.sources);
 const neg = SMARD.years[SMARD_JAHR];
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: h1, description, path, lang }), breadcrumbSchema([{ name: de ? 'Start' : 'Home', path: route('home', lang) }, { name: h1, path }])]} breadcrumbs={[{ label: h1 }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">{h1}</h1></header>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">{h1}</h1></header>
   {de ? (
   <div class="prose prose-slate max-w-none">
     <p>Jede Zahl auf dieser Seite stammt aus einer von fünf Datendateien, die Skripte im Ordner <code>scripts/data</code> aus amtlichen Quellen erzeugen und datieren. Rechner und Texte lesen nur aus diesen Dateien. Ändert sich ein Fördersatz oder ein Strompreis, ändert er sich auf allen Seiten zugleich; die Beispiele in den Texten werden bei jedem Build neu gerechnet.</p>

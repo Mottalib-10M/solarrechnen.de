@@ -7,8 +7,8 @@ const lang = 'en';
 const description = 'Write to us if a feed-in rate is out of date, your meter shows more or less than the calculator, a postcode is mapped wrongly or you would like to embed a calculator.';
 ---
 <PageLayout title={`Contact ${SITE_NAMES[lang]}: report an error, embed a calculator`} description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path: route('contact', lang), lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Contact</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Contact</h1>
     <p>Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. We usually reply within a week.</p>
     <h2>Your yield differs from the calculator</h2>
     <p>Send the share link from the calculator and the annual figures from your app or meter, ideally with a photo of the mounting. Common causes are afternoon shade, an inverter with 600 rather than 800 VA, or a year with little sun. If the error is ours, we correct it and add the case as a test.</p>

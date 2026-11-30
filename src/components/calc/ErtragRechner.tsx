@@ -52,14 +52,15 @@ export default function ErtragRechner({ lang = 'de', methodHref, preset = {}, id
             <NumberField id={`${idp}-n`} label={tx(lang, 'Neigung', 'Tilt')} value={tilt} onChange={setTilt} unit="°" max={90} lang={lang} />
           </div>
         </form>
-        <div aria-live="polite" data-resultat className={kasten}>
+        <div aria-live="polite" data-resultat className={`${kasten} lg:row-span-2`}>
           <Kopf label={tx(lang, 'Ertrag pro Jahr', 'Yield per year')} wert={kwh(lang, spez * kwp)} unter={tx(lang, `${f.num(spez)} kWh je kWp`, `${f.num(spez)} kWh per kWp`)} />
           <Zeilen rows={rows} />
-          <Monate lang={lang} werte={monate} />
           <Rechenweg lang={lang} steps={steps} />
           <Aktionen lang={lang} text={() => tx(lang, `PV-Ertrag PLZ ${plz}: ${f.num(spez)} kWh je kWp`, `PV yield postcode ${plz}: ${f.num(spez)} kWh per kWp`)} />
           <Hinweis lang={lang} methodHref={methodHref} />
         </div>
+        {/* Monatsbalken unter den Feldern (2026-11-30) : im Ergebnis standen mehrere hundert px unter dem Formular leer. */}
+        <div className="mt-4 lg:col-start-1 lg:mt-0"><Monate lang={lang} werte={monate} /></div>
       </div>
     </div>
   );

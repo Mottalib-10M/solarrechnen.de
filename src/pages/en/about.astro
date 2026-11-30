@@ -9,7 +9,7 @@ import { EIGEN } from '../../lib/engine/eigen';
 const lang = 'en';
 ---
 <PageLayout title="Solarrechnen: Publisher, Data and Checks Behind the Tools" description="Who runs the calculators for plug-in solar, rooftop PV, batteries and the German feed-in tariff, where the data comes from, how it is checked and what we avoid." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path: route('about', lang) }])]} breadcrumbs={[{ label: 'About' }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">About {SITE_NAMES.en}</h1></header>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">About {SITE_NAMES.en}</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
     <p>{SITE_NAMES.en} is published by Radif Partners. It started from a frustration anyone shopping for balcony solar in Germany will recognise: almost every yield calculator online belongs to a retailer, an installer or a comparison portal. Some assume a self-consumption share that never shows up on the electricity bill, some only reveal the result after a quote request, and nearly all ask for a region rather than a place.</p>

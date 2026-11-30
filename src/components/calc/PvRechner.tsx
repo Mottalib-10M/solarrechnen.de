@@ -90,7 +90,7 @@ export default function PvRechner({ lang = 'de', methodHref, preset = {}, idp = 
             <div className="mt-4"><SelectField id={`${idp}-ib`} label={tx(lang, 'Inbetriebnahme im Zeitraum', 'Commissioned in period')} value={inb} onChange={setInb} options={periodeOpt(lang)} /></div>
           </details>
         </form>
-        <div aria-live="polite" data-resultat className={kasten}>
+        <div aria-live="polite" data-resultat className={`${kasten} lg:row-span-2`}>
           <Kopf label={tx(lang, 'Nutzen pro Jahr', 'Benefit per year')} wert={f.eur(r.nutzenJahr)} unter={tx(lang, `${kwh(lang, r.ertrag)} Solarstrom · Amortisation ${r.amortisationJahre === null ? '–' : f.num(r.amortisationJahre, 1) + ' Jahre'}`, `${kwh(lang, r.ertrag)} of solar power · payback ${r.amortisationJahre === null ? '–' : f.num(r.amortisationJahre, 1) + ' years'}`)} />
           <div className="mt-3"><StackedBar ariaPrefix={tx(lang, 'Verwendung des Solarstroms', 'Where the solar power goes')} total={r.ertrag} segments={[
             { label: tx(lang, 'selbst genutzt', 'used at home'), value: r.selbst, color: '#703400' },
@@ -98,11 +98,12 @@ export default function PvRechner({ lang = 'de', methodHref, preset = {}, idp = 
             { label: tx(lang, 'abgeregelt', 'curtailed'), value: r.abgeregelt, color: '#cbd5e1' },
           ]} /></div>
           <Zeilen rows={rows} />
-          <Monate lang={lang} werte={monate} />
           <Rechenweg lang={lang} steps={steps} />
           <Aktionen lang={lang} text={() => tx(lang, `PV ${f.num(kwp, 1)} kWp, PLZ ${plz}: ${kwh(lang, r.ertrag)}, ${f.eur(r.nutzenJahr)} Nutzen im Jahr`, `PV ${f.num(kwp, 1)} kWp, postcode ${plz}: ${kwh(lang, r.ertrag)}, ${f.eur(r.nutzenJahr)} benefit a year`)} />
           <Hinweis lang={lang} methodHref={methodHref} />
         </div>
+        {/* Monatsbalken unter den Feldern (2026-11-30) : im Ergebnis standen mehrere hundert px unter dem Formular leer. */}
+        <div className="mt-4 lg:col-start-1 lg:mt-0"><Monate lang={lang} werte={monate} /></div>
       </div>
     </div>
   );

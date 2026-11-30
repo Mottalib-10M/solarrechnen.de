@@ -51,7 +51,7 @@ const regeln = de ? [
 ];
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} sources={sources}>
-  <header class="mb-4">
+  <header slot="bandeau">
     <p class="text-sm font-semibold uppercase tracking-wide text-accent-700">{de ? `PVGIS für jede Postleitzahl · Einspeisevergütung ab ${displayDate(AKTUELL.von, tag)}` : `PVGIS for every postcode · feed-in tariff from ${displayDate(AKTUELL.von, tag)}`}</p>
     <h1 class="mt-1 text-3xl font-bold text-navy-900 md:text-[2.5rem] md:leading-tight">{x.h1}</h1>
     <p class="mt-2 text-lg text-navy-700">{x.intro}</p>

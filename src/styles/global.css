@@ -38,6 +38,8 @@ h1, h2, h3, h4 { hyphens: auto; overflow-wrap: break-word; }
   main :not(.overflow-x-auto) > table { display: block; }
   .tableau-defile { box-shadow: inset -14px 0 12px -12px rgb(0 0 0 / .3); }
   .tableau-defile.fin { box-shadow: none; }
+  /* indice visible posé par le script de fin de BaseLayout (texte dans la langue de la page) */
+  [data-indice-defilement]::before { content: attr(data-indice-defilement); display: block; position: sticky; inset-inline-start: 0; width: max-content; margin-bottom: .15rem; font-size: .8rem; line-height: 1.25; color: #475569; }
 }
 
 /* Aide d'un champ (RECETTE §10.3) : dans une rangée à deux champs, si le voisin de droite n'a pas
@@ -91,19 +93,23 @@ html, body { overflow-x: clip; }
 header nav[aria-label] { background: #141414; border-bottom: 5px solid #FFCE00; }
 header nav[aria-label] > div:first-child, header nav[aria-label] > div:first-child a, header nav[aria-label] > div:first-child button, header nav[aria-label] > div:first-child span { color: #FFFFFF; }
 header nav[aria-label] > div:first-child a:hover, header nav[aria-label] .nav-dropdown-trigger:hover { background: rgba(255,255,255,.14); }
-header nav[aria-label] .nav-dropdown-panel, header nav[aria-label] .nav-dropdown-panel * { color: #0F172A; }
+header nav[aria-label] .nav-dropdown-panel, header nav[aria-label] .nav-dropdown-panel *, header nav[aria-label] > div:first-child .nav-dropdown-panel :is(a,button,span) { color: #0F172A; }
+header nav[aria-label] > div:first-child .nav-dropdown-panel a:hover { background: #F1F1F1; }
 header nav[aria-label] .nav-dropdown-panel { background: #FFFFFF; }
 #mobile-menu { background: #FFFFFF; }
 #mobile-menu, #mobile-menu a, #mobile-menu span, #mobile-menu button { color: #0F172A; }
 header nav[aria-label] img { background: #FFFFFF; border-radius: 7px; padding: 2px; }
-main > div.max-w-6xl > header:has(h1) { background: #141414; box-shadow: 0 0 0 100vmax #141414; clip-path: inset(0 -100vmax); padding-top: 0; padding-bottom: 1rem; margin-bottom: 0; border: 0; }
-/* bandeau en tête de page (sans fil d'Ariane) : il couvre aussi la marge haute du conteneur, pas de bande blanche sous l'en-tête */
-main:not(:has(nav[aria-label])) > div.max-w-6xl > header:has(h1):first-child { clip-path: inset(-1.25rem -100vmax 0 -100vmax); }
-:is(main > div.max-w-6xl > header:has(h1)), :is(main > div.max-w-6xl > header:has(h1)) :not(svg, svg *) { color: #FFFFFF; border-color: rgba(255,255,255,.35); }
-:is(main > div.max-w-6xl > header:has(h1)) a { text-decoration: underline; text-decoration-color: #FFCE00; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-:is(main > div.max-w-6xl > header:has(h1)) h1 { letter-spacing: -0.02em; }
-:is(main > div.max-w-6xl > header:has(h1)) :is(a,li,div,span)[class*="bg-"]:not(h1) { background: rgba(255,255,255,.12); }
-:is(main > div.max-w-6xl > header:has(h1)) :is(a,button)[class*="bg-"] { background: #FFCE00; color: #111111; border-color: #FFCE00; text-decoration: none; }
+/* Bandeau unique (recette du 2026-11-28, posée le 2026-11-30) : fil d'Ariane, titre et chapeau dans un seul conteneur
+   peint [data-bandeau] de BaseLayout, sur toutes les pages. Avant : header peint par une ombre étalée, seulement
+   quand il était enfant direct du conteneur (pages intérieures sans bandeau, fil d'Ariane sur ruban clair). */
+main [data-bandeau] { background: #141414; }
+main [data-bandeau] > div { display: flow-root; }
+main [data-bandeau] :is(a,span,li,p,h1,time,small,strong,em,div):not([data-outil] *) { color: #FFFFFF !important; border-color: rgba(255,255,255,.35); }
+main [data-bandeau] a { text-decoration: underline; text-decoration-color: #FFCE00; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+main [data-bandeau] h1 { letter-spacing: -0.02em; }
+main [data-bandeau] header { margin-bottom: 0; border: 0; }
+/* section teintée en tête de contenu (simulateur de l'accueil, pages légales) : collée au bandeau, pas de bande blanche */
+main [data-bandeau] + div.max-w-6xl > :is(section,div.prose,div.clamp):first-child:nth-of-type(odd) { margin-top: -1rem; }
 main astro-island > div[class*="rounded"]:first-child { background: #FFFFFF; border-top: 6px solid #FFCE00; }
 main > div.max-w-6xl > :is(section,div.prose,div.clamp):nth-of-type(odd) { background: #E3E3E3; box-shadow: 0 0 0 100vmax #E3E3E3; clip-path: inset(0 -100vmax); padding-top: 1.2rem; padding-bottom: 1.2rem; }
 main h2:not(footer h2) { color: #141414; text-decoration: none; border-bottom: 5px solid #FFCE00; padding-bottom: .3rem; width: fit-content; }
@@ -111,9 +117,7 @@ main h3 { color: #141414; }
 main :is([class*="text-navy-400"], [class*="text-navy-500"]) { color: #3B4A5E; }
 main :is(button[type="submit"], :is(a,button):is([class~="bg-accent-500"],[class~="bg-accent-600"],[class~="bg-accent-700"],[class~="bg-navy-900"])) { background: #FFCE00; color: #111111; border-color: #FFCE00; }
 main :is(button[type="submit"], :is(a,button):is([class~="bg-accent-500"],[class~="bg-accent-600"],[class~="bg-accent-700"])):hover { background: #FFCE00; }
-main :is(.prose a, p > a, li > a):not([class*="bg-"], footer *, [class*="bg-navy-8"] *, [class*="bg-navy-9"] *, [class*="bg-accent-8"] *, [class*="bg-accent-9"] *) { color: #141414; text-decoration: underline; text-decoration-color: #FFCE00; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-/* liens du bandeau : blancs (la règle des liens soulignés du contenu les rendait bleus sur le bandeau) */
-main > div.max-w-6xl > header:has(h1) :is(.prose a, p > a, li > a):not([class*="bg-"]) { color: #fff; }
+main :is(.prose a, p > a, li > a):not([class*="bg-"], footer *, [data-bandeau] *, [class*="bg-navy-8"] *, [class*="bg-navy-9"] *, [class*="bg-accent-8"] *, [class*="bg-accent-9"] *) { color: #141414; text-decoration: underline; text-decoration-color: #FFCE00; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 main .bg-accent-50 { background: #F1F1F1; border-left: 6px solid #FFCE00; }
 main table thead th { color: #141414; border-bottom: 3px solid #FFCE00; }
 main table tbody tr:first-child > * { border-top: 4px solid #FFFFFF; }

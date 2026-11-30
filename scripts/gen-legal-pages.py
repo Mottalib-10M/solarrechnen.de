@@ -686,6 +686,16 @@ def imports(depth, body):
     return '\n'.join(lignes)
 
 
+def bandeau_h1(body):
+    """h1 dans le bandeau unique (slot="bandeau" de PageLayout, recette du 2026-11-28), jamais dans la prose."""
+    m = re.match(r'\s*<h1>(.*?)</h1>\n', body)
+    h = ''
+    if m:
+        h = f'  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">{m.group(1)}</h1></header>\n'
+        body = body[m.end():]
+    return h + '  <div class="prose prose-slate max-w-none">\n' + body + "\n  </div>\n</PageLayout>\n"
+
+
 def page(lang, kind, region, depth, body):
     t = T[lang]
     titre = remplir(t['title'][kind], lang, region)
@@ -704,7 +714,7 @@ def page(lang, kind, region, depth, body):
             "     les marqueurs site:debut et site:fin. */}\n"
             "<PageLayout title={title} description={description} lang={lang} noindex={true} "
             f"breadcrumbs={{[{{ label: '{bc}' }}]}} showAuthor={{false}}>\n"
-            '  <div class="prose prose-slate max-w-none">\n' + body + "\n  </div>\n</PageLayout>\n")
+            + bandeau_h1(body))
 
 
 def bloc_site(ancien):
@@ -843,3 +853,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

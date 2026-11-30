@@ -9,7 +9,7 @@ import { EIGEN } from '../../lib/engine/eigen';
 const lang = 'de';
 ---
 <PageLayout title="Solarrechnen: Herausgeber, Daten und Prüfung der Rechner" description="Wer hinter den Rechnern für Balkonkraftwerk, Photovoltaik, Speicher und Einspeisevergütung steht, woher die Daten kommen, wie geprüft wird, was wir nicht tun." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Start', path: route('home', lang) }, { name: 'Über uns', path: route('about', lang) }])]} breadcrumbs={[{ label: 'Über uns' }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Über {SITE_NAMES.de}</h1></header>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">Über {SITE_NAMES.de}</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><p class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</p><p class="text-navy-700">{AUTHOR_ROLE[lang]}</p></div>
     <p>{SITE_NAMES.de} wird von Radif Partners herausgegeben. Der Anlass war ein Ärgernis, das jeder kennt, der ein Balkonkraftwerk kaufen will: Fast jeder Ertragsrechner im Netz gehört einem Händler, einem Installateur oder einem Vergleichsportal. Die einen rechnen mit einem Eigenverbrauch, der auf der Stromrechnung nie ankommt, die anderen geben das Ergebnis erst nach einer Angebotsanfrage heraus, und fast alle fragen nach einer Region statt nach dem Ort.</p>
