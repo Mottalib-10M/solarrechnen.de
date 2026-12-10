@@ -125,11 +125,12 @@ describe('Rechnungen von Hand nachvollzogen', () => {
     const b = { ort: null, neigung: 30, azimut: 0, verbrauchKwh: 4000, speicherKwh: 0, modus: 'teil' as const, smartMeter: false, preisCt: 36, kostenEur: 0 };
     expect(rechnePv({ ...b, kwp: 30 }).nullsteuer).toBe(true); expect(rechnePv({ ...b, kwp: 30.5 }).steuerfrei).toBe(false);
   });
-  it('Entwurf EEG 2027: Übergangszahlung = anzulegender Wert − 1 ct für 36 Monate, ab 50 kW keine', () => {
+  it('EEG 2027 (Ausschussfassung): Dachanlage unter 20 kW 7 ct für 20 Jahre, ab 20 kW kein fester Satz', () => {
     const v = vergleich2027(10, 5000);
-    // BT-Drs. 21/7867, § 48 Abs. 1 (6,2 ct) und § 53 Abs. 1 (minus 1 ct) im Entwurf: 5,2 ct
-    expect(v.satz27).toBeCloseTo(5.2, 6);
-    expect(v.summe27).toBeCloseTo(5000 * v.satz27 / 100 * 3, 6);
-    expect(vergleich2027(50, 5000).summe27).toBe(0);
+    // BT-Drs. 21/9691, Begründung zu § 53: anzulegender Wert 8 ct minus 1 ct bei Inbetriebnahme 2027
+    expect(v.satz27).toBeCloseTo(7, 6);
+    expect(v.summe27).toBeCloseTo(5000 * 0.07 * 20, 6);
+    expect(vergleich2027(19.9, 5000).berechtigt).toBe(true);
+    expect(vergleich2027(20, 5000).summe27).toBe(0);
   });
 });

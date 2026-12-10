@@ -42,25 +42,25 @@
     "ust_regelsatz": 0.19
   },
   "eeg2027": {
-    "_quelle": "Gesetzentwurf der Bundesregierung, BT-Drucksache 21/7867 vom 07.09.2026 (Entwurf, nicht in Kraft)",
-    "drucksache": "21/7867",
-    "datum": "2026-09-07",
-    "uebergang_lt50_inbetrieb_vor": "2028-01-01",
-    "uebergang_lt25_inbetrieb_vor": "2029-01-01",
-    "uebergang_lt7_inbetrieb_vor": "2031-01-01",
-    "uebergang_kw": [
-      50,
-      25,
-      7
-    ],
-    "uebergang_monate": 36,
-    "uebergang_abzug_ct": 1,
-    "_anzulegend_ct": "§ 48 Abs. 1 Satz 1 EEG 2027 im Entwurf (Art. 1 Nr. 78, S. 45 der Drucksache): einheitlich 6,2 Cent/kWh statt 7 Cent; Degression nach § 49 Satz 1 erst ab 01.08.2027. Gelesen am 31.10.2026.",
+    "_quelle": "Beschlussempfehlung des Ausschusses für Wirtschaft und Energie, BT-Drucksache 21/9691 vom 09.12.2026 (Vorabfassung), ändert den Regierungsentwurf BT-Drucksache 21/7867 vom 07.09.2026. Nicht in Kraft: Bundestag, Bundesrat (18.12.2026) und Genehmigung der EU-Kommission stehen aus. Gelesen am 10.12.2026.",
+    "drucksache": "21/9691",
+    "datum": "2026-12-09",
+    "entwurf_drucksache": "21/7867",
+    "entwurf_datum": "2026-09-07",
+    "_verguetung": "Begründung zu § 21 Abs. 1 und § 25 (S. 197, 202): Einspeisevergütung 20 Jahre nur für neue Anlagen unter 20 kW mit Inbetriebnahme vor dem 01.01.2031; Übergangszahlung und Direktvermarktungsbonus (§ 50c RegE) gestrichen. Begründung zu § 53 (S. 217-218): Dachanlagen unter 20 kW 7 ct bei Inbetriebnahme 2027 und 2028 (8 ct - 1 ct), 6,5 ct 2029, 6 ct 2030; sonstige Anlagen unter 20 kW 5,8 ct (6,2 ct - 0,4 ct).",
+    "verguetung_unter_kw": 20,
+    "verguetung_jahre": 20,
+    "verguetung_inbetrieb_vor": "2031-01-01",
+    "dach_satz_ct": { "2027": 7.0, "2028": 7.0, "2029": 6.5, "2030": 6.0 },
     "anzulegend_ct": 6.2,
-    "degression_ab": "2027-08-01",
+    "sonstige_satz_ct": 5.8,
+    "_marktwert": "§ 21 Abs. 1 Satz 1 Nr. 3: Marktwertdurchleitung (Jahresmarktwert, höchstens 10 ct) für 20 bis unter 50 kW und für Anlagen unter 20 kW ab 2031; unentgeltliche Abnahme nur unter 75 kW; ab 75 kW Direktvermarktung.",
+    "marktwert_bis_kw": 50,
+    "marktwert_max_ct": 10,
+    "unentgeltlich_unter_kw": 75,
+    "_kappung": "§ 9 Abs. 2 Satz 1 Nr. 3 und Abs. 2b in der Fassung des Ausschusses: Dachanlagen unter 20 kW ohne Direktvermarktung 50 % bis zum Smart Meter (andere Anlagen 60 %); Dachanlagen von 20 bis unter 100 kW dauerhaft 50 %, auch mit Smart Meter.",
     "kappung_anteil": 0.5,
-    "dv_bonus_ct": 1.5,
-    "dv_bonus_monate": 48,
+    "kappung_dauerhaft_ab_kw": 20,
     "smgw_ab_kw": 2
   },
   "speicher": {
@@ -261,6 +261,13 @@
       "label": {
         "de": "Bundestag, Textarchiv 12. November 2026: EEG 2023 nur bis 31. Dezember 2026 von der EU-Kommission genehmigt, EEG-Novelle noch im Verfahren",
         "en": "Bundestag, text archive 12 November 2026: EEG 2023 approved by the European Commission only until 31 December 2026, EEG reform still before Parliament"
+      }
+    },
+    "bt_eeg2027_ausschuss": {
+      "url": "https://dserver.bundestag.de/btd/21/096/2109691.pdf",
+      "label": {
+        "de": "Bundestag, Drucksache 21/9691 vom 9. Dezember 2026: Beschlussempfehlung des Ausschusses für Wirtschaft und Energie zum EEG 2027",
+        "en": "Bundestag printed paper 21/9691 of 9 December 2026: recommendation of the Committee on Economic Affairs and Energy on the EEG 2027"
       }
     },
     "bt_eeg2027": {

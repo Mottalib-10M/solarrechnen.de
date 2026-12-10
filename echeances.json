@@ -1,0 +1,8 @@
+[
+  {"page": "/de/einspeiseverguetung-2027/", "chiffre": "EEG 2027 beschlossen (Bundestag, Bundesrat 18.12.2026) und verkündet; Sätze der Ausschussfassung (Drs. 21/9691) bestätigen", "source": "Bundesgesetzblatt / bundestag.de", "relireLe": "2026-12-19"},
+  {"page": "/de/einspeiseverguetung/", "chiffre": "Fördersätze für Inbetriebnahmen ab 01.01.2027 (und Dateiformat für scripts/data/fetch-eeg.py)", "source": "Bundesnetzagentur, EEG-Förderung", "relireLe": "2027-01-05"},
+  {"page": "/de/", "chiffre": "Strompreis Haushalte 2026-S2", "source": "Eurostat nrg_pc_204", "relireLe": "2027-04-30"},
+  {"page": "/en/", "chiffre": "EEG 2027 as passed (Federal Law Gazette) and Eurostat price 2026-S2", "source": "Bundesgesetzblatt / Eurostat nrg_pc_204", "relireLe": "2026-12-19"},
+  {"page": "/en/feed-in-tariff/", "chiffre": "Rates for commissioning from 01.01.2027", "source": "Bundesnetzagentur, EEG-Förderung", "relireLe": "2027-01-05"},
+  {"page": "/en/solar-pv-calculator/", "chiffre": "Rates for commissioning from 01.01.2027", "source": "Bundesnetzagentur, EEG-Förderung", "relireLe": "2027-01-05"}
+]

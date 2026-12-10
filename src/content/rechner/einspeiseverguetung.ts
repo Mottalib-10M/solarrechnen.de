@@ -30,7 +30,7 @@ export default defineGuide({
   order: 10,
   tool: 'eeg',
   related: ['einspeiseverguetung-2027', 'volleinspeisung-teileinspeisung', 'solarspitzengesetz', 'negative-strompreise', 'photovoltaik-rechner', 'photovoltaik-steuer'],
-  sources: ['bnetza_saetze', 'bnetza_archiv', 'eeg_21', 'eeg_48', 'eeg_49', 'eeg_51', 'eeg_9', 'bt_eeg2027'],
+  sources: ['bnetza_saetze', 'bnetza_archiv', 'eeg_21', 'eeg_48', 'eeg_49', 'eeg_51', 'eeg_9', 'bt_eeg2027', 'bt_eeg2027_ausschuss'],
   de: {
     slug: 'einspeiseverguetung',
     nav: 'Einspeisevergütung',
@@ -63,7 +63,7 @@ ${h.table(['Anlage', 'Teileinspeisung', 'Volleinspeisung'], [10, 12, 15, 25, 40,
 <p>Zwei Regeln des Solarspitzengesetzes betreffen Anlagen ab dem ${h.date(P.solarspitzen.stichtag)}. Ohne Smart Meter dürfen sie nur ${h.pct(P.solarspitzen.begrenzung_anteil, 0)} ihrer Leistung einspeisen (${h.src('eeg_9', '§ 9 Abs. 2 EEG')}); mit Smart Meter entfällt die Vergütung, solange der Börsenpreis negativ ist (${h.src('eeg_51', '§ 51 EEG')}). Der Rechner berücksichtigt je nach Auswahl das eine oder das andere. Die Absenkung um ${h.pct(P.eeg.degression_halbjahr, 0)} je Halbjahr regelt ${h.src('eeg_49', '§ 49 EEG')}; sie trifft nur neue Anlagen. Mehr dazu unter ${h.a('solarspitzengesetz', 'Solarspitzengesetz')} und ${h.a('negative-strompreise', 'negative Strompreise')}.</p>
 
 <h2>Was ab 2027 geplant ist</h2>
-<p>Alle Sätze auf dieser Seite gelten nach dem EEG 2023 für Anlagen, die bis zum ${h.date(P.eeg.anwendbar_bis)} in Betrieb gehen. Für spätere Anlagen hat die Bundesregierung einen ${h.src('bt_eeg2027', 'Gesetzentwurf')} vorgelegt, der die feste Vergütung für neue Anlagen durch eine befristete Übergangszahlung ersetzen würde. Er ist noch nicht beschlossen. Was er für eine Anlage bedeuten würde, rechnet ${h.a('einspeiseverguetung-2027', 'Einspeisevergütung 2027')} als Vergleich. Wer zwischen Teil- und Volleinspeisung schwankt, findet die Abwägung unter ${h.a('volleinspeisung-teileinspeisung', 'Volleinspeisung oder Teileinspeisung')}.</p>`,
+<p>Alle Sätze auf dieser Seite gelten nach dem EEG 2023 für Anlagen, die bis zum ${h.date(P.eeg.anwendbar_bis)} in Betrieb gehen. Für spätere Anlagen gilt das EEG 2027, das noch nicht beschlossen ist. In der ${h.src('bt_eeg2027_ausschuss', 'Fassung des Bundestagsausschusses')} vom ${h.date(P.eeg2027.datum)} bekämen neue Dachanlagen unter ${P.eeg2027.verguetung_unter_kw} kW ${h.num(P.eeg2027.dach_satz_ct['2027'], 1)} Cent je kWh für ${P.eeg2027.verguetung_jahre} Jahre, größere Anlagen keinen festen Satz mehr. Was er für eine Anlage bedeuten würde, rechnet ${h.a('einspeiseverguetung-2027', 'Einspeisevergütung 2027')} als Vergleich. Wer zwischen Teil- und Volleinspeisung schwankt, findet die Abwägung unter ${h.a('volleinspeisung-teileinspeisung', 'Volleinspeisung oder Teileinspeisung')}.</p>`,
   },
   en: {
     slug: 'feed-in-tariff',
@@ -97,6 +97,6 @@ ${h.table(['System', 'Surplus feed-in', 'Full feed-in'], [10, 12, 15, 25, 40, 60
 <p>Two rules of the solar peak law affect systems from ${h.date(P.solarspitzen.stichtag)}. Without a smart meter they may export only ${h.pct(P.solarspitzen.begrenzung_anteil, 0)} of their capacity (${h.src('eeg_9', 'section 9(2) EEG')}); with one, no payment is made while the wholesale price is negative (${h.src('eeg_51', 'section 51 EEG')}). The calculator applies one or the other depending on your choice. The reduction of ${h.pct(P.eeg.degression_halbjahr, 0)} per half-year is set by ${h.src('eeg_49', 'section 49 EEG')}; it only affects new systems. More under ${h.a('solarspitzengesetz', 'solar peak law')} and ${h.a('negative-strompreise', 'negative power prices')}.</p>
 
 <h2>What is planned from 2027</h2>
-<p>All rates on this page apply under the EEG 2023 to systems commissioned up to ${h.date(P.eeg.anwendbar_bis)}. For later systems the federal government has tabled a ${h.src('bt_eeg2027', 'draft bill')} that would replace the fixed payment for new systems with a time-limited transitional payment. It has not been passed. What it would mean for a system is compared under ${h.a('einspeiseverguetung-2027', 'feed-in tariff 2027')}. If you are torn between surplus and full feed-in, see ${h.a('volleinspeisung-teileinspeisung', 'full or surplus feed-in')}.</p>`,
+<p>All rates on this page apply under the EEG 2023 to systems commissioned up to ${h.date(P.eeg.anwendbar_bis)}. Later systems fall under the EEG 2027, which has not been passed. In the ${h.src('bt_eeg2027_ausschuss', 'Bundestag committee version')} of ${h.date(P.eeg2027.datum)}, new rooftop systems below ${P.eeg2027.verguetung_unter_kw} kW would get ${h.num(P.eeg2027.dach_satz_ct['2027'], 1)} cents per kWh for ${P.eeg2027.verguetung_jahre} years, larger systems no fixed rate. What it would mean for a system is compared under ${h.a('einspeiseverguetung-2027', 'feed-in tariff 2027')}. If you are torn between surplus and full feed-in, see ${h.a('volleinspeisung-teileinspeisung', 'full or surplus feed-in')}.</p>`,
   },
 });

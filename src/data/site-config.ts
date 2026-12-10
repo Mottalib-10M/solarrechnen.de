@@ -10,7 +10,10 @@ export const CURRENCY = 'EUR';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-10-15';
+/** Date du dernier commit qui touche src/ (scripts/date-maj.mjs, MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
+/** Mise en ligne du site : datePublished fixe. */
+export const DATE_PUBLISHED = '2026-10-17';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"de": "Herausgeber von Solarrechnern: Ertrag nach Postleitzahl, Eigenverbrauch, Einspeisevergütung", "en": "Publisher of German solar calculators: yield by postcode, self-consumption, feed-in tariff"};
 export const AUTHOR_DESC: Record<string, string> = {"de": "Radif Partners rechnet Balkonkraftwerke und Photovoltaikanlagen mit den Strahlungsdaten der EU-Kommission (PVGIS) für jede deutsche Postleitzahl und mit den Fördersätzen der Bundesnetzagentur. Kein Verkauf, keine Vermittlung von Angeboten.", "en": "Radif Partners models plug-in solar and rooftop PV with the European Commission's PVGIS radiation data for every German postcode and the Federal Network Agency's feed-in rates. Nothing is sold and no quotes are brokered."};
