@@ -4,7 +4,7 @@
   "price": 4169,
   "pv": 4068
  },
- "retrieved_at": "2026-12-07",
+ "retrieved_at": "2026-12-14",
  "years": {
   "2024": {
    "hours": 8784,
@@ -173,11 +173,11 @@
    "pv_marktwert_ct": 4.61
   },
   "2026": {
-   "hours": 8184,
+   "hours": 8352,
    "neg_hours": 462,
-   "pv_mwh": 83635071,
-   "pv_neg_mwh": 17196784,
-   "pv_value_eur": 5619177904,
+   "pv_mwh": 83417745,
+   "pv_neg_mwh": 17141308,
+   "pv_value_eur": 5623366848,
    "months": {
     "1": {
      "neg_hours": 2,
@@ -223,15 +223,15 @@
     },
     "8": {
      "neg_hours": 54,
-     "pv_mwh": 10661058,
+     "pv_mwh": 10661071,
      "pv_neg_mwh": 2092260,
      "pv_neg_share": 0.1963
     },
     "9": {
      "neg_hours": 36,
-     "pv_mwh": 8567381,
-     "pv_neg_mwh": 1160646,
-     "pv_neg_share": 0.1355
+     "pv_mwh": 8168036,
+     "pv_neg_mwh": 1105171,
+     "pv_neg_share": 0.1353
     },
     "10": {
      "neg_hours": 2,
@@ -247,13 +247,13 @@
     },
     "12": {
      "neg_hours": 0,
-     "pv_mwh": 282404,
+     "pv_mwh": 464409,
      "pv_neg_mwh": 0,
      "pv_neg_share": 0.0
     }
    },
-   "pv_neg_share": 0.2056,
-   "pv_marktwert_ct": 6.72
+   "pv_neg_share": 0.2055,
+   "pv_marktwert_ct": 6.74
   }
  }
 }
