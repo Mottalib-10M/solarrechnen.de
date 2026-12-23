@@ -42,7 +42,7 @@
     "ust_regelsatz": 0.19
   },
   "eeg2027": {
-    "_quelle": "Beschlussempfehlung des Ausschusses für Wirtschaft und Energie, BT-Drucksache 21/9691 vom 09.12.2026 (Vorabfassung), ändert den Regierungsentwurf BT-Drucksache 21/7867 vom 07.09.2026. Nicht in Kraft: Bundestag, Bundesrat (18.12.2026) und Genehmigung der EU-Kommission stehen aus. Gelesen am 10.12.2026.",
+    "_quelle": "Beschlussempfehlung des Ausschusses für Wirtschaft und Energie, BT-Drucksache 21/9691 vom 09.12.2026 (Vorabfassung), ändert den Regierungsentwurf BT-Drucksache 21/7867 vom 07.09.2026. Gelesen am 10.12.2026. Das vom Bundestag beschlossene Gesetz hat am 18.12.2026 den Bundesrat passiert (BundesratKOMPAKT, 1071. Sitzung, TOP 58, gelesen am 23.12.2026: 7 ct 2027 und 2028, 6,5 ct 2029, 6 ct 2030, Marktwert ab 2031, 21 bis 50 kW Marktwert ab 2027). Verkündung im Bundesgesetzblatt und Genehmigung der EU-Kommission am 23.12.2026 nicht geprüft.",
     "drucksache": "21/9691",
     "datum": "2026-12-09",
     "entwurf_drucksache": "21/7867",
@@ -263,6 +263,7 @@
         "en": "Bundestag, text archive 12 November 2026: EEG 2023 approved by the European Commission only until 31 December 2026, EEG reform still before Parliament"
       }
     },
+    "br_eeg2027": {"url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html", "label": {"de": "Bundesrat, BundesratKOMPAKT zur 1071. Sitzung am 18. Dezember 2026, TOP 58: EEG-Novelle passiert die Länderkammer (gelesen am 23. Dezember 2026)", "en": "Bundesrat, BundesratKOMPAKT on the 1071st session of 18 December 2026, item 58: the EEG amendment clears the Bundesrat (read on 23 December 2026)"}},
     "bt_eeg2027_ausschuss": {
       "url": "https://dserver.bundestag.de/btd/21/096/2109691.pdf",
       "label": {

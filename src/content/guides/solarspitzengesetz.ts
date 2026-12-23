@@ -79,7 +79,7 @@ ${h.table(['Fall (10 kWp, 4 000 kWh)', 'abgeregelt', 'Anteil am Ertrag', 'Verlus
 </ul>
 
 <h2>Und ab 2027?</h2>
-<p>Das EEG 2027 ist noch nicht beschlossen. In der Fassung des Bundestagsausschusses (${h.src('bt_eeg2027_ausschuss', 'Drucksache ' + P.eeg2027.drucksache)}) speisen neue Dachanlagen unter ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} kW ohne Direktvermarktung höchstens ${h.pct(P.eeg2027.kappung_anteil)} ein, bis ein Smart Meter steuert; Dachanlagen von ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} bis unter ${h.num(S.begrenzung_bis_kw)} kW dauerhaft ${h.pct(P.eeg2027.kappung_anteil)}, auch mit Smart Meter. Für Anlagen, die bis Ende ${jahrAlt} laufen, bleibt es beim heutigen Recht. Einzelheiten: ${h.a('einspeiseverguetung-2027', 'Einspeisevergütung 2027')}.</p>`,
+<p>Das EEG 2027 hat am 18. Dezember 2026 den Bundesrat passiert, ist aber noch nicht in Kraft. In der Fassung des Bundestagsausschusses (${h.src('bt_eeg2027_ausschuss', 'Drucksache ' + P.eeg2027.drucksache)}) speisen neue Dachanlagen unter ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} kW ohne Direktvermarktung höchstens ${h.pct(P.eeg2027.kappung_anteil)} ein, bis ein Smart Meter steuert; Dachanlagen von ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} bis unter ${h.num(S.begrenzung_bis_kw)} kW dauerhaft ${h.pct(P.eeg2027.kappung_anteil)}, auch mit Smart Meter. Für Anlagen, die bis Ende ${jahrAlt} laufen, bleibt es beim heutigen Recht. Einzelheiten: ${h.a('einspeiseverguetung-2027', 'Einspeisevergütung 2027')}.</p>`,
   },
   en: {
     slug: 'solar-peak-law',
@@ -129,6 +129,6 @@ ${h.table(['Case (10 kWp, 4,000 kWh)', 'curtailed', 'share of output', 'loss at 
 </ul>
 
 <h2>And from 2027?</h2>
-<p>The EEG 2027 has not been passed. In the Bundestag committee version (${h.src('bt_eeg2027_ausschuss', 'printed paper ' + P.eeg2027.drucksache)}), new rooftop systems below ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} kW without direct marketing export at most ${h.pct(P.eeg2027.kappung_anteil)} until a smart meter controls them; rooftop systems from ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} to below ${h.num(S.begrenzung_bis_kw)} kW stay at ${h.pct(P.eeg2027.kappung_anteil)} permanently, even with a smart meter. For systems running by the end of ${jahrAlt}, today’s rules remain. Details: ${h.a('einspeiseverguetung-2027', 'feed-in tariff 2027')}.</p>`,
+<p>The EEG 2027 cleared the Bundesrat on 18 December 2026 but is not yet in force. In the Bundestag committee version (${h.src('bt_eeg2027_ausschuss', 'printed paper ' + P.eeg2027.drucksache)}), new rooftop systems below ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} kW without direct marketing export at most ${h.pct(P.eeg2027.kappung_anteil)} until a smart meter controls them; rooftop systems from ${h.num(P.eeg2027.kappung_dauerhaft_ab_kw)} to below ${h.num(S.begrenzung_bis_kw)} kW stay at ${h.pct(P.eeg2027.kappung_anteil)} permanently, even with a smart meter. For systems running by the end of ${jahrAlt}, today’s rules remain. Details: ${h.a('einspeiseverguetung-2027', 'feed-in tariff 2027')}.</p>`,
   },
 });

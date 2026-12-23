@@ -85,7 +85,7 @@ ${h.table(['Fall', 'Nutzen im Jahr', 'Amortisation', `Überschuss nach ${h.num(J
 <p>Wer finanziert, zieht zusätzlich die Zinsen ab. Auch hier gilt: Der Zinssatz steht in Ihrem Kreditangebot, nicht in einer Tabelle. Eine Anlage, die sich bar knapp lohnt, kann mit Kredit ins Minus rutschen; eine mit großem Abstand zum Grenzpreis trägt auch einen Kredit.</p>
 
 <h2>Was danach kommt</h2>
-<p>Für Anlagen, die bis Ende ${P.eeg.anwendbar_bis.slice(0, 4)} in Betrieb gehen, gilt das EEG 2023 mit seinem festen Satz. Der Regierungsentwurf zum EEG 2027 ist noch nicht beschlossen; er würde die feste Vergütung für neue Anlagen umstellen, mehr unter ${h.a('einspeiseverguetung-2027', 'Einspeisevergütung 2027')}. Den eigenen Fall mit Postleitzahl, Speicher und Smart Meter rechnet der ${h.a('photovoltaik-rechner', 'Photovoltaik-Rechner')}, die Kostenseite zerlegt ${h.a('photovoltaik-kosten', 'Photovoltaik-Kosten')}.</p>`,
+<p>Für Anlagen, die bis Ende ${P.eeg.anwendbar_bis.slice(0, 4)} in Betrieb gehen, gilt das EEG 2023 mit seinem festen Satz. Das EEG 2027 hat am 18. Dezember 2026 den Bundesrat passiert; es stellt die feste Vergütung für neue Anlagen um, mehr unter ${h.a('einspeiseverguetung-2027', 'Einspeisevergütung 2027')}. Den eigenen Fall mit Postleitzahl, Speicher und Smart Meter rechnet der ${h.a('photovoltaik-rechner', 'Photovoltaik-Rechner')}, die Kostenseite zerlegt ${h.a('photovoltaik-kosten', 'Photovoltaik-Kosten')}.</p>`,
   },
   en: {
     slug: 'is-solar-pv-worth-it',
@@ -136,6 +136,6 @@ ${h.table(['Case', 'Benefit per year', 'Payback', `Surplus after ${h.num(J)} yea
 <p>If you finance the purchase, subtract the interest too; the rate is in your loan offer, not in any table.</p>
 
 <h2>What comes next</h2>
-<p>Systems commissioned by the end of ${P.eeg.anwendbar_bis.slice(0, 4)} fall under the EEG 2023 with its fixed rate. The government draft of the EEG 2027 has not been passed; it would change the fixed payment for new systems, see ${h.a('einspeiseverguetung-2027', 'feed-in tariff 2027')}. Your own case with postcode, battery and smart meter is worked out by the ${h.a('photovoltaik-rechner', 'solar PV calculator')}, and ${h.a('photovoltaik-kosten', 'solar PV cost')} breaks down the price side.</p>`,
+<p>Systems commissioned by the end of ${P.eeg.anwendbar_bis.slice(0, 4)} fall under the EEG 2023 with its fixed rate. The EEG 2027 cleared the Bundesrat on 18 December 2026; it changes the fixed payment for new systems, see ${h.a('einspeiseverguetung-2027', 'feed-in tariff 2027')}. Your own case with postcode, battery and smart meter is worked out by the ${h.a('photovoltaik-rechner', 'solar PV calculator')}, and ${h.a('photovoltaik-kosten', 'solar PV cost')} breaks down the price side.</p>`,
   },
 });
